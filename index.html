@@ -100,7 +100,7 @@ $('ig').onclick=async()=>{
 };
 const show=id=>document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==id);
 let score=0,dodge=0;
-const notes={3:'Kamu cantik kalau lagi fokus.',5:'Setengah jalan! Senyum dulu dong.',8:'Dikit lagi, hatiku hampir kamu dapat.'};
+const notes={3:'Kamu cantik kalau lagi fokus.',5:'Setengah jalann nii Senyum duluuu laas.',8:'Dikit lagi, hatiku hampir kamu dapat.'};
 function move(){
   const a=$('arena'),h=$('heart');
   h.style.left=Math.random()*(a.clientWidth-64)+'px';
@@ -134,7 +134,7 @@ function startSpace(){
       shots.forEach(s=>{if(!f.dead&&!s.dead&&Math.hypot(s.x-f.x,s.y-f.y)<26){s.dead=f.dead=true;kills++}});
     });
     foes=foes.filter(f=>!f.dead&&f.y<H+20);
-    if(!boss&&kills>=15){boss={x:W/2,y:70,hp:25,t:0};foes=[]}
+    if(!boss&&kills>=25){boss={x:W/2,y:70,hp:25,t:0};foes=[]}
     if(boss){
       boss.t+=dt;boss.x=W/2+Math.sin(boss.t*1.6)*(W/2-45);
       draw('👿',boss.x,boss.y,64);
@@ -143,7 +143,7 @@ function startSpace(){
     }
     shots=shots.filter(s=>!s.dead&&s.y>-20);
     draw('🚀',px,H-32,38);
-    $('info').textContent=boss?'Kalahkan bos Si Ragu!':'Alien kena: '+kills+' dari 25';
+    $('info').textContent=boss?'Kalahkan bos Si Raguu!':'Alien kena: '+kills+' dari 25';
     if(boss&&boss.hp<=0){onkeydown=null;startCards()}else requestAnimationFrame(loop);
   }
   requestAnimationFrame(loop);
