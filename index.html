@@ -57,8 +57,8 @@ body{background:linear-gradient(#2a1b4abf,#2a1b4abf),url("bg.jpg") center/cover 
 
 <section id="s7" hidden>
   <div class="big">🌷</div>
-  <h1>Sebelum itu…</h1>
-  <p id="thanks" aria-live="polite">Makasih ya, Gita, sudah mau main sampai sejauh ini.</p>
+  <h1>Sebelum tuuu…</h1>
+  <p id="thanks" aria-live="polite">Makasih yaaaaa, Gitaaa, sudah mau main sampai sejauh ini.</p>
   <button id="next">Lanjut</button>
 </section>
 
@@ -72,7 +72,7 @@ body{background:linear-gradient(#2a1b4abf,#2a1b4abf),url("bg.jpg") center/cover 
 <section id="s4" hidden>
   <div class="big" id="endIcon">🥰</div>
   <h1 id="endTitle">Yeaaaayyyyy timekasih, Gitaaa cantikk</h1>
-  <p id="endText">Mulai hari ini, kita resmi by valennn. Kirim jawabanmu ke aku, ya.</p>
+  <p id="endText">Mulai hari ini, kamuu aku suka terus by valennn. Kirim jawabanmu ke aku, ya.</p>
   <div id="send" hidden>
     <p style="margin:0 auto 10px;user-select:all">Iyaaaa, aku mau 💖</p>
     <button id="ig">Salin jawaban</button>
@@ -143,12 +143,12 @@ function startSpace(){
     }
     shots=shots.filter(s=>!s.dead&&s.y>-20);
     draw('🚀',px,H-32,38);
-    $('info').textContent=boss?'Kalahkan bos Si Ragu!':'Alien kena: '+kills+' dari 15';
+    $('info').textContent=boss?'Kalahkan bos Si Ragu!':'Alien kena: '+kills+' dari 25';
     if(boss&&boss.hp<=0){onkeydown=null;startCards()}else requestAnimationFrame(loop);
   }
   requestAnimationFrame(loop);
 }
-const teases=['Eh, yakin?','Coba pikir lagi…','Tombolnya malu dipencet.','Aku traktir es krim, deh.','Hatiku deg-degan nih.','Kalau memang tidak, pencet sekali lagi. Aku terima kok.'];
+const teases=['Eh, yakin pipyyy?','Coba pikir lagi…','Tombolnya malu dipencet.','cobaa lagii, deh.','Hatiku deg degan tauu pipy.','Kalau memang tidak, pencet sekali lagi. Aku terima kok.'];
 $('no').onclick=()=>{
   if(dodge<teases.length){
     const n=$('no');
@@ -158,7 +158,7 @@ $('no').onclick=()=>{
     return;
   }
   $('endIcon').textContent='🤍';
-  $('endTitle').textContent='Nggak apa-apa, Gita';
+  $('endTitle').textContent='Nggaa apa apa, Gitaaaa';
   $('endText').textContent='Makasih sudah jujur dan sudah mau main sampai akhir.';
   show('s4');
 };
